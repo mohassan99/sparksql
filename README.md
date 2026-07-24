@@ -1,6 +1,6 @@
 # Large-Scale Text Analysis with Apache Spark
 
-Analysis of the Google Books 1-gram dataset using Apache Spark 3.5 and PySpark, completed as part of the MS in Computer Science program at the University of Illinois at Urbana-Champaign (CS 498 Cloud Computing Applications).
+Analysis of the Google Books 1-gram dataset using Apache Spark 3.5 and PySpark.
 
 ## Overview
 
