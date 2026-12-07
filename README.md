@@ -12,8 +12,8 @@ This project implements a distributed data pipeline to analyze hundreds of milli
 - **Part B:** Count total rows using Spark SQL
 - **Part C:** Filter and count occurrences of a specific word using Spark SQL
 - **Part D:** Aggregate word frequencies with GroupBy, multi-column sorting, and LIMIT to find top words
-- **Part E:** Self-join to identify word co-occurrence patterns within the same year
-- **Part F:** Window functions with lead() to compute net word frequency increases across a 500-year span (1500–2000)
+- **Part E:** Spark SQL self-join on year to count word pairs that share a year
+- **Part F:** DataFrame aggregations (`min_by`, grouped sums and a join) to rank words by frequency increase from their first appearance between 1500 and 2000
 
 ## Stack
 
@@ -27,5 +27,7 @@ This project implements a distributed data pipeline to analyze hundreds of milli
 All code runs inside a Dockerized Spark environment. To run any part:
 
 ```bash
-spark-submit MP8_PartX.py
+spark-submit part_a.py   # part_a.py … part_f.py
 ```
+
+The scripts read the 1-gram data from a local `gbooks` file, which is not included.
